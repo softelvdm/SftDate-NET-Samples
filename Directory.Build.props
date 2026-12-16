@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <SftDateNETBin Condition="'$(SftDateNETBin)' == ''">$(MSBuildProgramFiles32)\Softelvdm\SftDate NET 3.0\Bin</SftDateNETBin>
+  </PropertyGroup>
+</Project>
